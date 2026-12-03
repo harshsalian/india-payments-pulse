@@ -15,7 +15,7 @@ from utils import (CENTROIDS, geo_frame, geo_key_and_names, inr, load_geojson_fi
                    num, pct_change, period_label)
 
 BASE = Path(__file__).parent
-DATA = BASE / "data"
+DATA = BASE / "data" if (BASE / "data").exists() else BASE
 GEO_PATH = DATA / "india_states.geojson"
 NAMES = ["aggregated_transaction", "aggregated_user", "map_transaction",
          "map_user", "top_transaction", "top_user"]
