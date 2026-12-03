@@ -1,0 +1,11 @@
+# Put this file at:  .streamlit/config.toml   (folder name starts with a dot)
+[theme]
+base = "light"
+primaryColor = "#9B8AE0"
+backgroundColor = "#FBF8FF"
+secondaryBackgroundColor = "#F1EAFE"
+textColor = "#3B3355"
+font = "sans serif"
+
+[server]
+headless = true
